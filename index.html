@@ -52,6 +52,83 @@
             </li>
           </ul>
         </address>
+
+        <div class="mobile-menu" data-menu>
+          <div class="container mobile-menu-container">
+            <button class="mobile-menu-close" type="button" data-menu-close>
+              <svg class="icon-x" width="8" height="8">
+                <use href="./images/icons.svg#icon-close-black"></use>
+              </svg>
+            </button>
+
+            <nav class="mobile-menu-nav">
+              <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                  <a class="mobile-nav-link current" href="./index.html"
+                    >Studio</a
+                  >
+                </li>
+                <li class="mobile-nav-item">
+                  <a class="mobile-nav-link" href="#">Portfolio</a>
+                </li>
+                <li class="mobile-nav-item">
+                  <a class="mobile-nav-link" href="#">Contacts</a>
+                </li>
+              </ul>
+            </nav>
+
+            <div class="soc-link">
+              <address class="menu-contacts">
+                <ul class="menu-contacts-list">
+                  <li class="menu-contacts-item">
+                    <a
+                      class="menu-contacts-link current"
+                      href="tel:+110001111111"
+                      >+11 (000) 111-11-11</a
+                    >
+                  </li>
+                  <li class="menu-contacts-item">
+                    <a
+                      class="menu-contacts-link"
+                      href="mailto:info@devstudio.com"
+                      >info@devstudio.com</a
+                    >
+                  </li>
+                </ul>
+              </address>
+              <ul class="icon-list menu-soc">
+                <li class="icon-list-item">
+                  <a class="nav-icon" href=""
+                    ><svg class="icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icon-list-item">
+                  <a class="nav-icon" href=""
+                    ><svg class="icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icon-list-item">
+                  <a class="nav-icon" href=""
+                    ><svg class="icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="icon-list-item">
+                  <a class="nav-icon" href=""
+                    ><svg class="icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -133,7 +210,11 @@
             <li class="team-item">
               <img
                 class="team-img"
-                src="./images/img-1.jpg"
+                srcset="
+                  ./images/team-new/team-1.jpg    1x,
+                  ./images/team-new/team-1@2x.jpg 2x
+                "
+                src="./images/team-new/team-1.jpg"
                 alt="Profile photo of Mark Guerrero"
                 width="264"
                 height="260"
@@ -180,7 +261,11 @@
             <li class="team-item">
               <img
                 class="team-img"
-                src="./images/img-2.jpg"
+                srcset="
+                  ./images/team-new/team-2.jpg    1x,
+                  ./images/team-new/team-2@2x.jpg 2x
+                "
+                src="./images/team-new/team-2.jpg"
                 alt="Profile photo of Tom Ford"
                 width="264"
                 height="260"
@@ -227,7 +312,11 @@
             <li class="team-item">
               <img
                 class="team-img"
-                src="./images/img-3.jpg"
+                srcset="
+                  ./images/team-new/team-3.jpg    1x,
+                  ./images/team-new/team-3@2x.jpg 2x
+                "
+                src="./images/team-new/team-3.jpg"
                 alt="Profile photo of Camila Garcia"
                 width="264"
                 height="260"
@@ -274,7 +363,11 @@
             <li class="team-item">
               <img
                 class="team-img"
-                src="./images/img-4.jpg"
+                srcset="
+                  ./images/team-new/team-4.jpg    1x,
+                  ./images/team-new/team-4@2x.jpg 2x
+                "
+                src="./images/team-new/team-4.jpg"
                 alt="Profile photo of Daniel Wilson"
                 width="264"
                 height="260"
@@ -328,12 +421,39 @@
           <ul class="portfolio-list">
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                <img
-                  src="./images/portfolio/img-banking.jpg"
-                  alt="Mobile banking app interface"
-                  width="360"
-                  height="300"
-                />
+
+                                <picture>
+                  <source
+                    media="(min-width: 1158px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-desk-1-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-desk-1@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-tab-1-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-tab-1@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-mob-1-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-mob-1@2x-min.jpg 2x
+                    "
+                  />
+
+                  <img
+                    src="./images/portfolio-new/portfolio-desk-1-min.jpg"
+                    alt="Mobile banking app interface"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -341,12 +461,39 @@
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                <img
-                  src="./images/portfolio/img-cashless.jpg"
-                  alt="Cashless payment"
-                  width="360"
-                  height="300"
-                />
+
+                      <picture>
+                  <source
+                    media="(min-width: 1158px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-desk-2-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-desk-2@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-tab-2-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-tab-2@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-mob-2-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-mob-2@2x-min.jpg 2x
+                    "
+                  />
+
+                  <img
+                    src="./images/portfolio-new/portfolio-desk-2-min.jpg"
+                    alt="Cashless payment"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -354,12 +501,39 @@
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                <img
-                  src="./images/portfolio/img-meditattion.jpg"
-                  alt="Meditation app"
-                  width="360"
-                  height="300"
-                />
+
+                                <picture>
+                  <source
+                    media="(min-width: 1158px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-desk-3-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-desk-3@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-tab-3-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-tab-3@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-mob-3-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-mob-3@2x-min.jpg 2x
+                    "
+                  />
+
+                  <img
+                    src="./images/portfolio-new/portfolio-desk-3-min.jpg"
+                    alt="Meditation app"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -367,12 +541,40 @@
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                <img
-                  src="./images/portfolio/img-taxi.jpg"
-                  alt="Taxi service"
-                  width="360"
-                  height="300"
-                />
+
+                     <picture>
+                  <source
+                    media="(min-width: 1158px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-desk-4-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-desk-4@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-tab-4-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-tab-4@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-mob-4-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-mob-4@2x-min.jpg 2x
+                    "
+                  />
+
+                  <img
+                    src="./images/portfolio-new/portfolio-desk-4-min.jpg"
+                    alt="Taxi service"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
+        
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -380,12 +582,39 @@
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                <img
-                  src="./images/portfolio/img-screen.jpg"
-                  alt="Screen illustrations"
-                  width="360"
-                  height="300"
-                />
+                            <picture>
+                  <source
+                    media="(min-width: 1158px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-desk-5-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-desk-5@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-tab-5-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-tab-5@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-mob-5-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-mob-5@2x-min.jpg 2x
+                    "
+                  />
+
+                  <img
+                    src="./images/portfolio-new/portfolio-desk-5-min.jpg"
+                    alt="Screen illustrations"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
+              
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -393,12 +622,39 @@
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                <img
-                  src="./images/portfolio/img-courses.jpg"
-                  alt="Online courses"
-                  width="360"
-                  height="300"
-                />
+
+                              <picture>
+                  <source
+                    media="(min-width: 1158px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-desk-6-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-desk-6@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(min-width: 768px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-tab-6-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-tab-6@2x-min.jpg 2x
+                    "
+                  />
+
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./images/portfolio-new/portfolio-mob-6-min.jpg    1x,
+                      ./images/portfolio-new/portfolio-mob-6@2x-min.jpg 2x
+                    "
+                  />
+
+                  <img
+                    src="./images/portfolio-new/portfolio-desk-6-min.jpg"
+                    alt="Online courses"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -585,5 +841,7 @@
       </div>
     </div>
     <!-- /BACKDROP WITH MODAL -->
+    <script src="./js/modal.js"></script>
+    <script src="./js/menu.js"></script>
   </body>
 </html>
