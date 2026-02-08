@@ -52,12 +52,17 @@
             </li>
           </ul>
         </address>
+        <button class="burger-btn" type="button" data-menu-open>
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-burger"></use>
+          </svg>
+        </button>
 
         <div class="mobile-menu" data-menu>
           <div class="container mobile-menu-container">
             <button class="mobile-menu-close" type="button" data-menu-close>
               <svg class="icon-x" width="8" height="8">
-                <use href="./images/icons.svg#icon-close-black"></use>
+                <use href="./images/icons.svg#icon-close"></use>
               </svg>
             </button>
 
@@ -137,7 +142,9 @@
       <section class="hero">
         <div class="container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button class="hero-button" type="button">Order Service</button>
+          <button class="hero-button" type="button" data-modal-open>
+            Order Service
+          </button>
         </div>
       </section>
 
@@ -421,8 +428,7 @@
           <ul class="portfolio-list">
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-
-                                <picture>
+                <picture>
                   <source
                     media="(min-width: 1158px)"
                     srcset="
@@ -457,12 +463,15 @@
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
+              <div class="portfolio-info">
+                <h3 class="portfolio-title">Banking App</h3>
+                <p class="portfolio-text">App</p>
+              </div>
             </li>
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-
-                      <picture>
+                <picture>
                   <source
                     media="(min-width: 1158px)"
                     srcset="
@@ -497,12 +506,15 @@
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
+                    <div class="portfolio-info">
+                <h3 class="portfolio-title">Banking App</h3>
+                <p class="portfolio-text">App</p>
+              </div>
             </li>
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-
-                                <picture>
+                <picture>
                   <source
                     media="(min-width: 1158px)"
                     srcset="
@@ -537,12 +549,15 @@
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
+                    <div class="portfolio-info">
+                <h3 class="portfolio-title">Banking App</h3>
+                <p class="portfolio-text">App</p>
+              </div>
             </li>
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-
-                     <picture>
+                <picture>
                   <source
                     media="(min-width: 1158px)"
                     srcset="
@@ -574,15 +589,19 @@
                     height="300"
                   />
                 </picture>
-        
+
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
+              </div>
+                    <div class="portfolio-info">
+                <h3 class="portfolio-title">Banking App</h3>
+                <p class="portfolio-text">App</p>
               </div>
             </li>
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-                            <picture>
+                <picture>
                   <source
                     media="(min-width: 1158px)"
                     srcset="
@@ -614,7 +633,7 @@
                     height="300"
                   />
                 </picture>
-              
+
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
               </div>
@@ -622,8 +641,7 @@
 
             <li class="portfolio-list-item">
               <div class="portfolio-thumb">
-
-                              <picture>
+                <picture>
                   <source
                     media="(min-width: 1158px)"
                     srcset="
@@ -657,6 +675,10 @@
                 </picture>
                 <!-- prettier-ignore -->
                 <p class="portfolio-overlay">14 Stylish and User-Friendly App Design Concepts · Task Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud Storage App</p>
+              </div>
+                    <div class="portfolio-info">
+                <h3 class="portfolio-title">Banking App</h3>
+                <p class="portfolio-text">App</p>
               </div>
             </li>
           </ul>
@@ -734,9 +756,9 @@
       </div>
     </footer>
     <!-- BACKDROP WITH MODAL -->
-    <div class="backdrop is-open">
+    <div class="backdrop" data-modal>
       <div class="modal">
-        <button class="modal-close-btn" type="button">
+        <button class="modal-close-btn" type="button" data-modal-close>
           <svg class="modal-close-btn-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
